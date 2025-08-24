@@ -4,4 +4,10 @@ int account number;
 int account_holder;
 int balance';
 
+private calculateInterest();
+
+
 }
+
+
+
